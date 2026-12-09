@@ -29,6 +29,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#channel">Channel</a></li>
+                <li><a href="#featured-channel">Featured channel</a></li>
                 <li><a href="#videos">Videos</a></li>
                 <li><a href="#latest_videos">My latest videos</a></li>
                 
@@ -57,7 +58,7 @@
             <div class="about-grid">
                 <p>
                     I’m DNStream,
-                    This site was created by dude_dubai_code (also known as MRCtech) on YouTube
+                    This site was created by MRCtech so Explore the channel behind @mrc_tech and discover more creator tips, tech, and tutorials.
                 </p>
                 <p>
                     I create good minecraft youtube vides and helping my dearest fans
@@ -71,17 +72,49 @@
                 <p class="eyebrow">The channel</p>
                 <h2 class="random_text">DNStream on YouTube</h2>
             </div>
-            <div class="channel-card">
-                <div>
-                    
-                    <p>
-                        Making amazing minecraft videos and editing tutorials Subscribe in order to get all the latest updates
-                    </p>
-                    <a class="btn btn-primary" href="https://www.youtube.com/@dn-stream/featured" target="_blank" rel="noopener noreferrer">Subscribe</a>
+            <div class="channel-card featured-channel-card">
+                <img class="featured-channel-avatar" src="https://unavatar.io/youtube/dn-stream" alt="DNStream channel profile picture" loading="lazy">
+                <div class="featured-channel-copy">
+                    <p class="eyebrow">Minecraft creator</p>
+                    <h3>DNStream</h3>
+                    <p>Making Minecraft videos and editing tutorials. Visit the channel for new videos and updates.</p>
+                    <a class="btn btn-primary" href="https://www.youtube.com/@dn-stream" target="_blank" rel="noopener noreferrer">Visit the channel <span aria-hidden="true">↗</span></a>
                 </div>
-                
-                </dl>
+                <span class="featured-channel-mark" aria-hidden="true">MAIN CHANNEL</span>
             </div>
+        </section>
+
+        <section id="featured-channel" class="section featured-channel-section">
+            <div class="section-head">
+                <p class="eyebrow">Creator spotlight</p>
+                <h2 class="random_text">Featured Channel</h2>
+            </div>
+            <article class="featured-channel-card">
+                <img class="featured-channel-avatar" src="https://unavatar.io/youtube/mrc_tech" alt="Mr Code Tech channel profile picture" loading="lazy">
+                <div class="featured-channel-copy">
+                    <p class="eyebrow">A channel worth checking out</p>
+                    <h3>MRCtech</h3>
+                    <p>This site was created by @mrc_tech so Explore the channel behind @mrc_tech and discover more creator tips, tech, and tutorials.</p>
+                    <a class="btn btn-primary" href="https://www.youtube.com/@mrc_tech" target="_blank" rel="noopener noreferrer">Visit the channel <span aria-hidden="true">↗</span></a>
+                </div>
+                <span class="featured-channel-mark" aria-hidden="true">FEATURED</span>
+            </article>
+        </section>
+
+        <section id="discord" class="section discord-section">
+            <article class="discord-card">
+                <div class="discord-icon" aria-hidden="true">
+                    <svg viewBox="0 0 127.14 96.36" role="img" focusable="false">
+                        <path fill="currentColor" d="M107.7 8.07A105.15 105.15 0 0 0 81.47 0a72.06 72.06 0 0 0-3.36 6.95 97.68 97.68 0 0 0-29.08 0A72.37 72.37 0 0 0 45.67 0a105.89 105.89 0 0 0-26.25 8.09C2.79 32.65-1.71 56.6.54 80.21a105.73 105.73 0 0 0 32.18 16.15 77.7 77.7 0 0 0 6.89-11.1 68.42 68.42 0 0 1-10.85-5.17c.91-.66 1.8-1.34 2.66-2.04 20.92 9.78 43.6 9.78 64.27 0 .87.7 1.76 1.38 2.66 2.04a68.68 68.68 0 0 1-10.87 5.18 77.2 77.2 0 0 0 6.89 11.09 105.25 105.25 0 0 0 32.2-16.15c2.65-27.39-4.54-51.12-18.87-72.14ZM42.43 65.65c-6.28 0-11.45-5.76-11.45-12.84s5.06-12.84 11.45-12.84 11.56 5.82 11.45 12.84c0 7.08-5.06 12.84-11.45 12.84Zm42.28 0c-6.28 0-11.45-5.76-11.45-12.84s5.06-12.84 11.45-12.84 11.56 5.82 11.45 12.84c0 7.08-5.06 12.84-11.45 12.84Z"/>
+                    </svg>
+                </div>
+                <div class="discord-copy">
+                    <p class="eyebrow">Join the community</p>
+                    <h2>Come hang out on Discord</h2>
+                    <p>Join the server to chat, connect with the community, and keep up with the latest.</p>
+                </div>
+                <a class="btn btn-primary" href="https://discord.gg/3ZdC5srUQ" target="_blank" rel="noopener noreferrer">Join the Discord <span aria-hidden="true">↗</span></a>
+            </article>
         </section>
 
         <section id="videos" class="section">
@@ -89,7 +122,7 @@
                 <p class="eyebrow">Featured</p>
                 <h2 class="random_text">Most popular from the channel</h2>
             </div>
-            <div id="video-grid-popular" class="video-grid"></div>
+            <div id="video-grid-popular" class="video-grid video-grid_latest"></div>
         </section>
         <section id="latest_videos" class="section">
             <div class="section-head">
@@ -111,3 +144,4 @@
     <script src="script.js"></script>
 </body>
 </html>
+
